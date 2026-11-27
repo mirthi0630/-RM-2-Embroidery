@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>(RM)² Embroidery | Custom Shirts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">(RM)² <span>EMBROIDERY</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#customise">Customise</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-btn" href="#customise">Create Yours ↗</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">YOUR STYLE. YOUR DESIGN.</p>
+    <h1>Wear Your<br><span>Own Story.</span></h1>
+    <p class="hero-text">
+      Custom shirts. Unique embroidery.
+      Designed by you, crafted by us.
+    </p>
+    <a href="#customise" class="gold-btn">CUSTOMISE YOUR SHIRT ↗</a>
+  </div>
+  <div class="hero-image">
+    <img src="images/shirt-3.png.jpeg" alt="Custom embroidered shirt">
+    <div class="image-label">MADE JUST FOR YOU</div>
+  </div>
+</section>
+
+<section class="colours section">
+  <p class="eyebrow">CHOOSE YOUR STYLE</p>
+  <h2>Available Shirt Colours</h2>
+  <div class="colour-grid">
+    <div><span style="background:#080808"></span>Black</div>
+    <div><span style="background:#fff"></span>White</div>
+    <div><span style="background:#800020"></span>Wine Red</div>
+    <div><span style="background:#101d40"></span>Navy Blue</div>
+    <div><span style="background:#173d28"></span>Dark Green</div>
+    <div><span style="background:#c5a66b"></span>Sandal Gold</div>
+  </div>
+</section>
+
+<section class="gallery section" id="gallery">
+  <p class="eyebrow">OUR COLLECTION</p>
+  <h2>Embroidery Inspiration</h2>
+  <p class="section-desc">
+    Explore our shirt styles and get inspired.
+    You can also request your own design.
+  </p>
+  <div class="gallery-grid">
+    <div class="product">
+      <img src="images/image-4.png.jpeg" alt="Pink embroidered shirt">
+      <h3>Feature Collection</h3>
+      <p>Creative floral embroidery</p>
+    </div>
+    <div class="product">
+      <img src="images/image-5.png.jpeg" alt="Navy embroidered shirt">
+      <h3>Premium Collection</h3>
+      <p>Elegant Deer embroidery</p>
+    </div>
+    <div class="product">
+      <img src="images/image-6.png.jpeg" alt="Black embroidered shirt">
+      <h3>Trending Collection</h3>
+      <p>Simple artistic embroidery</p>
+    </div>
+    <div class="product">
+      <img src="images/shirt-1.png.jpeg" alt="Black lion embroidery shirt">
+      <h3>Royal Collection</h3>
+      <p>Gold Horse embroidery</p>
+    </div>
+    <div class="product">
+      <img src="images/image-7.png.jpeg" alt="Wine red shirt">
+      <h3>Classic Collection</h3>
+      <p>Rose embroidery</p>
+    </div>
+    <div class="product">
+      <img src="images/image-2.png.jpeg" alt="White shirt">
+      <h3>Love symbol Collection</h3>
+      <p>Unique artistic designs</p>
+    </div>
+    <div class="product">
+      <img src="images/image-8.png.jpeg" alt="Sandal shirt">
+      <h3>Aesthetic Collection</h3>
+      <p>Royal designs</p>
+    </div>
+  </div>
+</section>
+
+<section class="custom-section section" id="customise">
+  <p class="eyebrow">MAKE IT YOURS</p>
+  <h2>Customise Your Shirt</h2>
+  <p class="section-desc">
+    Choose your preferences and send your design request.
+  </p>
+
+  <form id="customForm">
+    <div class="form-grid">
+      <div class="field">
+        <label>Your Name *</label>
+        <input id="customerName" type="text" placeholder="Enter your name" required>
+      </div>
+
+      <div class="field">
+        <label>Mobile Number *</label>
+        <input id="customerPhone" type="tel"
+          placeholder="Enter your mobile number"
+          pattern="[0-9]{10}" maxlength="10" required>
+      </div>
+
+      <div class="field">
+        <label>Shirt Colour *</label>
+        <select id="shirtColour" required>
+          <option value="">Select colour</option>
+          <option>Black</option>
+          <option>White</option>
+          <option>Wine Red</option>
+          <option>Navy Blue</option>
+          <option>Dark Green</option>
+          <option>Sandal Gold</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Embroidery Type *</label>
+        <select id="embroideryType" required>
+          <option value="">Choose design type</option>
+          <option>Thread Embroidery</option>
+          <option>Beads Embroidery</option>
+          <option>Premium Embroidery</option>
+          <option>Double colour Embroidery</option>
+          <option>My Own Online Design</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Shirt Size *</label>
+        <select id="shirtSize" required>
+          <option value="">Select size</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+          <option>XXL</option>
+          <option>Other / Discuss on WhatsApp</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Quantity *</label>
+        <input id="quantity" type="number" min="1"
+          max="100" value="1" required>
+      </div>
+
+      <div class="field full">
+        <label>Choose Design</label>
+        <select id="designChoice">
+          <option>My Own Design</option>
+          <option>Floral Design</option>
+          <option>Butterfly Design</option>
+          <option>Horse Design</option>
+          <option>Lion Design</option>
+          <option>Rose Design</option>
+          <option>Bird Design</option>
+          <option>Feather Design</option>
+        </select>
+      </div>
+
+      <div class="field full">
+        <label>Upload Your Reference Design</label>
+        <input id="designFile" type="file"
+          accept="image/*">
+        <p class="hint">Upload your favourite online design or reference picture.</p>
+        <img id="preview" alt="Design preview"
+          style="display:none;max-width:180px;margin-top:12px;border-radius:10px">
+      </div>
+
+      <div class="field full">
+        <label>Describe Your Customisation</label>
+        <textarea id="description" rows="4"
+          placeholder="Tell us where you want the embroidery, design size, thread colour and other details..."></textarea>
+      </div>
+    </div>
+
+    <p class="price-note">
+      PRICE IS BASED ON YOUR DESIGN & CUSTOMISATION.
+      FINAL PRICE WILL BE CONFIRMED THROUGH WHATSAPP.
+    </p>
+
+    <button type="submit" class="gold-btn submit-btn">
+      SEND CUSTOM ORDER ON WHATSAPP ↗
+    </button>
+  </form>
+</section>
+
+<section class="contact section" id="contact">
+  <p class="eyebrow">LET'S CREATE SOMETHING UNIQUE</p>
+  <h2>Have a Design in Mind?</h2>
+  <p>Contact us to discuss your embroidery and pricing.</p>
+  <a href="https://wa.me/918870641227"
+     target="_blank" class="gold-btn">
+    CHAT WITH US ON WHATSAPP ↗
+  </a>
+</section>
+
+<footer>
+  <a href="#" class="logo">(RM)² <span>EMBROIDERY</span></a>
+  <p>Wear Your Story. Own Your Style.</p>
+  <p>© 2026 (RM)² Embroidery. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
